@@ -19,13 +19,4 @@ jobs:
           dependencyResolutionManagement { repositories { google(); mavenCentral() } }
           include ':app'
           EOF
-          cat > app/build.gradle <<'EOF'
-          plugins { id 'com.android.application' version '8.5.2' }
-          android {
-            namespace 'com.pamuk.kedi'
-            compileSdk 34
-            defaultConfig { applicationId 'com.pamuk.kedi'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
-          }
-          EOF
-          cat > app/src/main/AndroidManifest.xml <<'EOF'
-          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+          cat > app/build.gradle
